@@ -1,0 +1,20 @@
+==================================================
+              HƯỚNG DẪN SỬ DỤNG ZALO LITE
+==================================================
+
+Thư mục này gồm 2 phiên bản Zalo Lite để bạn tùy chọn sử dụng:
+
+1. ZaloLite.exe (Khuyên dùng - Bản Native C++):
+   - Dung lượng siêu nhẹ chỉ ~600 KB.
+   - Chạy trên nền tảng Microsoft Edge WebView2 có sẵn của Windows 10/11.
+   - Khởi động cực nhanh, tiết kiệm tối đa RAM và CPU.
+   - Tích hợp sẵn bộ lọc tối ưu và các tính năng mở rộng ZBiz.
+
+2. ZaloLite-Portable.exe (Bản Portable Tauri):
+   - Dung lượng ~18 MB.
+   - Bản portable độc lập, không cần cài đặt.
+
+Mẹo sử dụng:
+- Bạn chỉ cần nhấp đúp chuột vào "ZaloLite.exe" để mở và đăng nhập dùng ngay.
+- Nếu muốn đưa icon ra màn hình chính (Desktop):
+  Nhấp chuột phải vào "ZaloLite.exe" -> Chọn "Show more options" (nếu là Win 11) -> "Send to" -> "Desktop (create shortcut)".

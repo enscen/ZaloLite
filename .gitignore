@@ -1,0 +1,19 @@
+# WebView2 / Runtime user data & cache
+*.WebView2/
+EBWebView/
+zalo_history.db*
+*.db
+*.db-shm
+*.db-wal
+*.log
+logs/
+data/
+cache/
+stickers_cache/
+
+# OS & Editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
