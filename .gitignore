@@ -11,6 +11,13 @@ data/
 cache/
 stickers_cache/
 
+# Build artifacts
+*.obj
+*.res
+target/
+build/
+dist/
+
 # OS & Editor
 Thumbs.db
 Desktop.ini

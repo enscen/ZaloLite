@@ -1,0 +1,45 @@
+# Rust build artifacts
+target/
+dist/
+
+# Active session credentials and tokens (CRITICAL: NEVER COMMIT)
+session.json
+session*.json
+session*.bak
+
+# Local message caches & databases
+threads_cache.json
+threads_cache*.json
+app_settings.json
+*.db
+*.db-shm
+*.db-wal
+zalo_history.db
+
+# Media and packet capture caches
+stickers_cache/
+dump/
+qr.png
+*.flow
+Zalo_app_icon_redesign_*.jpg
+call_relay.json
+call_trace.log
+
+# Generated graph/tooling output
+graphify-out/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+src.bak*
+*.zip
+.env
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
+Thumbs.db
